@@ -1,0 +1,36 @@
+{
+ "started_utc": "2026-12-27T05:54:30Z",
+ "finished_utc": "2026-12-27T05:55:00Z",
+ "obi_build": {
+  "built_utc": "2026-12-27T05:52:18Z",
+  "binary_sha256": "f8b8390d57fd7aa89beb754d6bf3f054967cc7b65bbc53515fe50721ed9b668d",
+  "binary_bytes": 183687562,
+  "embedded": {
+   "go_version": "go1.27.4",
+   "vcs_revision": "a60d283739697ff1384facd24a60d365d4c5e48c",
+   "vcs_modified": "false",
+   "trimpath": "true"
+  },
+  "go_image": "golang:1.27.4@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5",
+  "generator_image": "ghcr.io/open-telemetry/obi-generator:0.2.18@sha256:00da54aef610c9d8ed77757afab9c419079f17852bad0e02fe0102e5ce508be4"
+ },
+ "collector_image": "otel/opentelemetry-collector:0.156.0@sha256:0beba82d63792511591522a8d582904b9a8ae81710357bfcab731607b8b0ffe2",
+ "input_sha256": {
+  "build-obi.sh": "0f743cac10e90ecee73decd4fd1cf070f98c0e197f37abf14479815e5061ed36",
+  "collector.yml": "5b3a2f9b8b6137af22e70342e41d6383eb5790446bba7a5e1acf513dd4354ecb",
+  "mock_server.py": "ee37d665e340bcfa690f466f720d702593afcdcbad27cd146dd16139876a4e26",
+  "obi-config.yml": "230d51ff4d60e7e78f793ff0211232db8f83b71417cdaa70e2c76ffaaf5a9c29",
+  "provenance.py": "abbf6d3ee513a421aad9a9b6f2c9d4112831aa78d3e98dd1f4972f5775af8dd6",
+  "run.sh": "50eb72706233d1510f7e1a71f0a605ec1047a1460e6a935877024b17b2a62023",
+  "sanitize.py": "7be17636ddb6308e69b3d0f499f6584bd21b4f797dc91222fbc8c7713a48c57b",
+  "scenarios.py": "a6696998296cb7b18585c5b5982133a4c252fc2646d638d402dd7520526c7635",
+  "tokacct_client.py": "e6e0b46924a4126b641290e16020a0a314482ca9cc494fcfeac635bc9bd62dae",
+  "versions.env": "468f62941733572be2075ac6b5297cac1f6a829103c22055327645792be5fd7f"
+ },
+ "host": {
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "arch": "x86_64",
+  "python": "3.12.3",
+  "docker": "29.1.3"
+ }
+}

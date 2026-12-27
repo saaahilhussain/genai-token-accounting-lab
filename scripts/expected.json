@@ -1,0 +1,19 @@
+{
+ "tokens_per_generation": {"input": 36, "output": 691},
+ "scenarios": {
+  "create-only":                    {"generations": 1, "recorded": {"response": 1}},
+  "control-two-creates":            {"generations": 2, "recorded": {"response": 2}},
+  "create-get-x1":                  {"generations": 1, "recorded": {"response": 1, "_OTHER": 1}},
+  "create-get-x3":                  {"generations": 1, "recorded": {"response": 1, "_OTHER": 3}},
+  "background-get-completed":       {"generations": 1, "recorded": {"_OTHER": 1}},
+  "background-completed-reread-x2": {"generations": 1, "recorded": {"_OTHER": 3}},
+  "get-only":                       {"generations": 0, "recorded": {"_OTHER": 1}},
+  "queued":                         {"generations": 0, "recorded": {}},
+  "failed-background":              {"generations": 0, "recorded": {}},
+  "failed-http-500":                {"generations": 0, "recorded": {}},
+  "failed-with-usage-reread":       {"generations": 1, "recorded": {"_OTHER": 2}},
+  "cancelled":                      {"generations": 0, "recorded": {}},
+  "no-vendor-headers-create-get":   {"generations": 1, "recorded": {"response": 1}},
+  "app-exports-own-metrics":        {"generations": 1, "recorded": {}}
+ }
+}

@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+
+# Raw exports name the machine that made them. Only the sanitized files listed below may be committed.
+raw/
+*.log
+otlp-metrics*.jsonl
+results/*
+!results/reference/
+!results/repeat/
+results/reference/*
+results/repeat/*
+!results/*/SHA256SUMS
+!results/*/provenance.json
+!results/*/generations.jsonl
+!results/*/wire.jsonl
+!results/*/otlp.json
+!results/*/prometheus.txt

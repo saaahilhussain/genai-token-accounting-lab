@@ -1,0 +1,12 @@
+# Defaults except: OpenAI parsing on, body capture on (as in OBI's own GenAI tests), only our clients.
+ebpf:
+  buffer_sizes:
+    http: 65536
+  payload_extraction:
+    http:
+      genai:
+        openai:
+          enabled: true
+discovery:
+  instrument:
+    - cmd_args: "*tokacct_client.py*"
